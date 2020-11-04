@@ -41,7 +41,8 @@ Todos os testes devem resultar em sucesso. Caso algum teste falhe, verifique se 
 
 Agora que possui todo o ambiente de desenvolvimento necessário, você pode:
 
-- Idealizar novas funcionalidades
-- Desenvolver funcionalidades pendentes
-- Resolver bugs
-- Refatorar código
+- [Idealizar novas funcionalidades](https://github.com/isaacmsl/suapi/issues/new?assignees=&labels=enhancement&template=funcionalidades.md&title=feat%3A+Funcionalidade+legal)
+- [Desenvolver funcionalidades pendentes](https://github.com/isaacmsl/suapi/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+- [Resolver bugs](https://github.com/isaacmsl/suapi/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+- [Quero propor uma refatoração de código](https://github.com/isaacmsl/suapi/issues/new?assignees=&labels=refactor&template=refatora--es.md&title=refactor%3A+Refatorando+bits)
+- [Resolver refatorações de códigos pendentes](https://github.com/isaacmsl/suapi/issues?q=is%3Aissue+is%3Aopen+label%3Arefactor)
