@@ -14,3 +14,21 @@
 - Github CLI
 
 `gh repo clone isaacmsl/suapi`
+
+## 2. Instalando dependências
+
+- NPM
+
+`npm i`
+
+- Yarn
+
+`yarn`
+
+## 3. Criando variáveis de ambiente
+
+Na raiz do repositório, crie um arquivo chamado `.env` com o seguinte conteúdo:
+```
+MATRICULA=<SUAP_MATRICULA>
+SENHA=<SUA_SENHA>
+```
