@@ -35,4 +35,4 @@ Execute o comando:
 
 `npm test`
 
-Todos os testes devem resultar em sucesso. Caso algum teste falhe, por favor [crie uma nova issue](https://github.com/isaacmsl/suapi/issues/new) informando o que ocorreu.
+Todos os testes devem resultar em sucesso. Caso algum teste falhe, verifique se sua matricula e senha estão corretas. Caso não resolva, por favor [crie uma nova issue](https://github.com/isaacmsl/suapi/issues/new) informando o que acontece.
