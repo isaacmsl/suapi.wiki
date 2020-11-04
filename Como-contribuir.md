@@ -17,13 +17,9 @@
 
 ## 2. Instalando dependências
 
-- NPM
+Execute o comando:
 
 `npm i`
-
-- Yarn
-
-`yarn`
 
 ## 3. Criando variáveis de ambiente
 
@@ -32,3 +28,11 @@ Na raiz do repositório, crie um arquivo chamado `.env` com o seguinte conteúdo
 MATRICULA=<SUAP_MATRICULA>
 SENHA=<SUA_SENHA>
 ```
+
+## 4. Testando funcionalidades existentes
+
+Execute o comando:
+
+`npm test`
+
+Todos os testes devem resultar em sucesso. Caso algum teste falhe, por favor [crie uma nova issue](https://github.com/isaacmsl/suapi/issues/new) informando o que ocorreu.
