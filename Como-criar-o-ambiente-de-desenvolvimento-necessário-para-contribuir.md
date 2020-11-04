@@ -1,4 +1,4 @@
-## Clonando o repositório
+## 1. Clonando o repositório
 
 - git CLI
 
